@@ -1,5 +1,7 @@
 # So, what/who is Claudy?
 
+![logo claudy](https://github.com/les4sources/claudy/assets/293355/bfec7c9b-9ac8-4354-bda8-69dffe26e0c3)
+
 Claudy is the in-house web application for [Les 4 Sources](https://www.les4sources.be), a foundation whose activities are run by a collective of families living in Yvoir, Belgium, at the Domaine d'Ahinvaux.
 
 The collective runs various economic activities on the site, an old farm entirely renovated using ecological materials, as well as a conservatory orchard, pastures for 26 donkeys and a 1.5-hectare woodland.
