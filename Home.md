@@ -24,6 +24,8 @@ Les 4 Sources currently uses [Punchpass](https://punchpass.com) to manage activi
 
 ## Current Features
 
+<img width="1203" alt="CleanShot 2023-06-20 at 14 20 50@2x" src="https://github.com/les4sources/claudy/assets/293355/66b15f4f-ed0d-4680-bbc3-d69476ef57b6">
+
 * Calendar view: lodgings, rooms and spaces reservations
 * Lodgings and rooms bookings management
 * Space bookings management
