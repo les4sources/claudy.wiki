@@ -22,9 +22,10 @@ The other economic activities of Les 4 Sources are not yet managed via Claudy. T
 
 Les 4 Sources currently uses [Punchpass](https://punchpass.com) to manage activity reservations.
 
-## Current Features
+![CleanShot 2023-06-20 at 14 20 50@2x](https://github.com/les4sources/claudy/assets/293355/a39d8a8c-7c02-4879-9a47-1a594d61f46b)
 
-<img width="1203" alt="CleanShot 2023-06-20 at 14 20 50@2x" src="https://github.com/les4sources/claudy/assets/293355/66b15f4f-ed0d-4680-bbc3-d69476ef57b6">
+
+## Current Features
 
 * Calendar view: lodgings, rooms and spaces reservations
 * Lodgings and rooms bookings management
