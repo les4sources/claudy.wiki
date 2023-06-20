@@ -19,3 +19,32 @@ The other economic activities of Les 4 Sources are not yet managed via Claudy. T
 - activities, workshops and training courses organized by collective members
 
 Les 4 Sources currently uses [Punchpass](https://punchpass.com) to manage activity reservations.
+
+## Current Features
+
+* Calendar view: lodgings, rooms and spaces reservations
+* Lodgings and rooms bookings management
+* Space bookings management
+* [Public booking form for lodgings](https://app.les4sources.be/public/bookings/new)
+* A public page for each booking, including useful information for customers
+* Basic reporting (monthly revenues)
+
+## Upcoming Features
+
+* Hammock rental management
+* Bivouac space (for tents) bookings management
+* Global public booking form (for rooms, lodgings and spaces)
+
+# Technical Overview
+
+Claudy is an open-source software written in Ruby on Rails 7 with a PostgreSQL database, both hosted on a Linode/Akamai VPS.
+Deployment is managed with [Hatchbox](https://hatchbox.io).
+Error reporting is managed with [Sentry](https://sentry.io).
+
+We use [Hotwire](https://hotwired.dev/), [TailwindCSS](https://tailwindcss.com) and [Vite Ruby](https://vite-ruby.netlify.app).
+
+## Costs (/month)
+
+* Linode VPS (2 GB): $12 + $2.50 for backup service
+* Hatchbox: $10
+* Sentry: free account
